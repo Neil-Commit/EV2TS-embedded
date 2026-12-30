@@ -45,9 +45,6 @@ KM 12          KM 13.5          KM 15          KM 19          KM 23      KM 27
  
 Any ESP32 board can be used.
  
-> [!IMPORTANT]
-> Set every PN532 to **SPI mode (I1=0, I2=1)** and power it from an external **5V** supply with a shared ground.
- 
 ### Wiring
  
 The same pins are used on all three boards.
